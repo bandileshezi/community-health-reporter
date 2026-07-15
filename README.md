@@ -6,7 +6,29 @@ A full-stack web application that enables citizens to report community health is
 
 ## 📸 Application Preview
 
-*(Add screenshots here)*
+### 🔐 User Registration
+![User Registration](images/user_registration.png)
+
+### 🔑 Login Page
+![Login Page](images/login_pages.png)
+
+### 📊 User Dashboard
+![User Dashboard](images/user_report.png)
+
+### 📋 User Reports
+![User Reports](images/user_reports.png)
+
+### 📝 Community Health Reports
+![Community Health Reports](images/community_health_reports.png)
+
+### 📍 Interactive Map
+![Interactive Map](images/map.png)
+
+### 👨‍💼 Administrator Dashboard
+![Administrator Dashboard](images/administrator_dashboard.png)
+
+### 📂 Administrator Reports Management
+![Administrator Reports](images/cpmmunity_reports.png)
 
 ---
 
