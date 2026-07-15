@@ -28,7 +28,7 @@ A full-stack web application that enables citizens to report community health is
 ![Administrator Dashboard](images/administrator_dashboard.png)
 
 ### 📂 Administrator Reports Management
-![Administrator Reports](images/cpmmunity_reports.png)
+![Administrator Reports](images/community_reports.png)
 
 ---
 
